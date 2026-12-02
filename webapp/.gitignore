@@ -7,9 +7,6 @@ venv/
 __pycache__/
 *.pyc
 
-# Local database
-database.db
-
 # Generated security scan reports
 semgrep-results.json
 
